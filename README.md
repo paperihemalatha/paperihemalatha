@@ -1,4 +1,3 @@
-
 # Hi 👋, I'm Paperi Hemalatha
 
 ### Java Full Stack Developer | Bengaluru | Immediate Joiner
@@ -10,7 +9,7 @@ Java | Spring Boot | React | JavaScript | HTML | CSS | MySQL | REST APIs | Git |
 
 ### 🚀 Projects
 - **E-Commerce Management System** - Full stack shopping app with cart, login & admin panel - Java, Spring Boot, MySQL
-- **Fraud Detection System** - ML based transaction fraud detection - Python, Flask
+- **Fraud Detection System (Team Project)** - ML based transaction fraud detection - I contributed to Frontend Development (HTML, CSS, JavaScript) - Python, Flask
 - **Cleantech Waste Management** - AI waste classification using Transfer Learning - TensorFlow
 
 ### 📫 Connect
@@ -19,6 +18,6 @@ Java | Spring Boot | React | JavaScript | HTML | CSS | MySQL | REST APIs | Git |
 - Location: Bengaluru, India
 
 ### 🌱 Currently Learning
-Advanced React, Microservices, System Design
+Prompt Engineering & AI, Machine Learning Basics
 
-> Open to Java Full Stack Developer / Software Developer roles
+> Open to Java Full Stack Developer / Software Developer / AI Intern roles

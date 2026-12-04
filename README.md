@@ -13,7 +13,7 @@ Java | Spring Boot | React | JavaScript | HTML | CSS | MySQL | REST APIs | Git |
 - **Cleantech Waste Management** - AI waste classification using Transfer Learning - TensorFlow
 
 ### 📫 Connect
-- LinkedIn: https://www.linkedin.com/in/paperi-hemalatha
+- LinkedIn: www.linkedin.com/in/hemapaperi
 - Email: paperihemalatha@gmail.com
 - Location: Bengaluru, India
 

@@ -5,7 +5,7 @@
 I build scalable web applications using Java, Spring Boot, React and MySQL.
 
 ### 🛠 Tech Stack
-Java | Spring Boot | React | JavaScript | HTML | CSS | MySQL | REST APIs | Git | Python
+Java | Spring Boot  | JavaScript | HTML | CSS | MySQL | REST APIs | Git | Python
 
 ### 🚀 Projects
 - **E-Commerce Management System** - Full stack shopping app with cart, login & admin panel - Java, Spring Boot, MySQL
